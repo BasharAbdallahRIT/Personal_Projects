@@ -1,0 +1,182 @@
+[
+  {
+    "code": "GE",
+    "description": "General Education Elective",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Anth",
+    "description": "Cultural Anthropology",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "EE PE",
+    "description": "BS Electrical Engineering Professional Elective",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "IslCult",
+    "description": "Islamic Culture course",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "APR",
+    "description": "Advertising and Public Relations",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "IE PE",
+    "description": "BS Industrial Engineering Professional Elective",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "WI",
+    "description": "Writing Intensive",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Arb",
+    "description": "Modern Languages and Cultures - Arabic",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Ext Core",
+    "description": "BS Mechanical Enigneering Extended Core Elective",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "GlbP",
+    "description": "Global Perspective",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Comm",
+    "description": "Communication",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Appl",
+    "description": "BS Mechanical Engineering Applied Elective",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "ArtP",
+    "description": "Artistic Perspective",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "CrtWrt",
+    "description": "Creative Writing",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "CIT Conc",
+    "description": "BS CIT Concentration",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "EthP",
+    "description": "Ethical Perspective",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "DigLit",
+    "description": "Digital Literature and Comparative Media",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Adv Opt",
+    "description": "BS CSEC Advanced Option",
+    "category": "MAJOR ELECTIVES"
+  },
+  {
+    "code": "SocP",
+    "description": "Social Perspective",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Econ",
+    "description": "Economics",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "SciPrin",
+    "description": "Science Principles (non-lab science)",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Ethics",
+    "description": "Ethics",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "NatSci",
+    "description": "Natural Science Principle",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Fr",
+    "description": "Modern Languages and Cultures - French",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Imm",
+    "description": "Immersion",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "Hist",
+    "description": "History",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Imm*",
+    "description": "required course option for that Immersion",
+    "category": "GEN ED/LIBERAL ARTS REQUIREMENTS"
+  },
+  {
+    "code": "IntlRel",
+    "description": "International Relations",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Langsci",
+    "description": "Language Science",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Lit",
+    "description": "Literature and Media",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Math",
+    "description": "Mathematics",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Phil",
+    "description": "Philosophy",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Psyc",
+    "description": "Psychology",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Rel",
+    "description": "Religios Studies",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "SOCI",
+    "description": "Sociology",
+    "category": "IMMERSIONS"
+  },
+  {
+    "code": "Spn",
+    "description": "Modern Languages – Spanish",
+    "category": "IMMERSIONS"
+  }
+]

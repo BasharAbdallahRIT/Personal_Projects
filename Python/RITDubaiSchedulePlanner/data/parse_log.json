@@ -1,0 +1,4786 @@
+[
+ {
+  "term": "Fall 2026",
+  "row": 3,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BUSINESS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 86,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "OLI"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 90,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 94,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 96,
+  "class_no": 17205,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "catalog"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 96,
+  "class_no": 17205,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 98,
+  "class_no": 18400,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "catalog"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 98,
+  "class_no": 18400,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 147,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS COMPUTER ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 153,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 156,
+  "class_no": 17081,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 157,
+  "class_no": 17082,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 158,
+  "class_no": 17083,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 161,
+  "class_no": 17084,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-3'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 162,
+  "class_no": 17085,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-3'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 163,
+  "class_no": 17086,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-3'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 164,
+  "class_no": 17392,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-3'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 165,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 198,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ME/MS ENGINEERING MNGMT"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 202,
+  "class_no": 17684,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 203,
+  "class_no": 17884,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 204,
+  "class_no": 17887,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 205,
+  "class_no": 19205,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 206,
+  "class_no": 19206,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 208,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 210,
+  "class_no": 17097,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 233,
+  "class_no": 17182,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 235,
+  "class_no": 17461,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 257,
+  "class_no": 17114,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 262,
+  "class_no": 17119,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 263,
+  "class_no": 17120,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 264,
+  "class_no": 17121,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 265,
+  "class_no": 17122,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 267,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ME/MS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 271,
+  "class_no": 17322,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 272,
+  "class_no": 17323,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 273,
+  "class_no": 17525,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 274,
+  "class_no": 17885,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 275,
+  "class_no": 17886,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 277,
+  "class_no": 17349,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 278,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "COMPUTING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 326,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS CYBERSECURITY"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 337,
+  "class_no": 18621,
+  "category": "days_whitespace",
+  "action": "trimmed",
+  "detail": "Days 'TR '"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 355,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS CIT"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 369,
+  "class_no": 18623,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 401,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MS CYBERSECURITY"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 408,
+  "class_no": 17431,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 409,
+  "class_no": 17500,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 410,
+  "class_no": 17526,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 411,
+  "class_no": 19134,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "credit range 1-6 recovered from Excel date 2026-01-06"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 415,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 448,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 487,
+  "class_no": 17172,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 488,
+  "class_no": 17172,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 497,
+  "class_no": 18620,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 518,
+  "class_no": 17254,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 528,
+  "class_no": 17377,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 563,
+  "class_no": 18553,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 648,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 712,
+  "class_no": 17017,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 712,
+  "class_no": 17017,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 714,
+  "class_no": 17469,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 714,
+  "class_no": 17469,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 716,
+  "class_no": 17662,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 716,
+  "class_no": 17662,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 718,
+  "class_no": 17676,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 718,
+  "class_no": 17676,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 740,
+  "class_no": 17621,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 740,
+  "class_no": 17621,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 742,
+  "class_no": 17622,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 742,
+  "class_no": 17622,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 744,
+  "class_no": 17623,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 746,
+  "class_no": 17624,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 746,
+  "class_no": 17624,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 748,
+  "class_no": 17824,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 748,
+  "class_no": 17824,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 750,
+  "class_no": 17825,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 750,
+  "class_no": 17825,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 752,
+  "class_no": 17847,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 752,
+  "class_no": 17847,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 754,
+  "class_no": 18569,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 754,
+  "class_no": 18569,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 756,
+  "class_no": 18570,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 756,
+  "class_no": 18570,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 758,
+  "class_no": 19106,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 758,
+  "class_no": 19106,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 760,
+  "class_no": 19145,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 760,
+  "class_no": 19145,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 762,
+  "class_no": 17625,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 762,
+  "class_no": 17625,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 764,
+  "class_no": 17626,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 764,
+  "class_no": 17626,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 766,
+  "class_no": 17627,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 766,
+  "class_no": 17627,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 768,
+  "class_no": 17628,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 768,
+  "class_no": 17628,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 770,
+  "class_no": 17830,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 770,
+  "class_no": 17830,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 772,
+  "class_no": 18571,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 772,
+  "class_no": 18571,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 774,
+  "class_no": 18572,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "credits"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 774,
+  "class_no": 18572,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "hours"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 812,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ASC"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 29,
+  "class_no": 17155,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 30,
+  "class_no": 17864,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 31,
+  "class_no": 17865,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 32,
+  "class_no": 17866,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 39,
+  "class_no": 17021,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "INTB 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 66,
+  "class_no": 17037,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 67,
+  "class_no": 17867,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 68,
+  "class_no": 17868,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 69,
+  "class_no": 17869,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 70,
+  "class_no": 17870,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-604: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 80,
+  "class_no": 17040,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 81,
+  "class_no": 17871,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 82,
+  "class_no": 17872,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 95,
+  "class_no": 17205,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Computational Prob Slv for Engnr, Computational Prob Slv for Engnr Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 97,
+  "class_no": 18400,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Computational Prob Slv for Engnr, Computational Prob Slv for Engnr Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 107,
+  "class_no": 17052,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 109,
+  "class_no": 17053,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 112,
+  "class_no": 17791,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 114,
+  "class_no": 17792,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 117,
+  "class_no": 18930,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 119,
+  "class_no": 18931,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I Lab, Circuits I Recitation); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 136,
+  "class_no": 17073,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Analog Electronics); departments: ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 190,
+  "class_no": 18680,
+  "category": "duplicate_class_no",
+  "action": "merged (identical meeting, cross-listed row)",
+  "detail": "EGEN 497 listed again under INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 261,
+  "class_no": 18680,
+  "category": "duplicate_class_no",
+  "action": "merged (identical meeting, cross-listed row)",
+  "detail": "EGEN 497 listed again under MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 142,
+  "class_no": 18680,
+  "category": "conflicting_values",
+  "action": "used max",
+  "detail": "enrollment_cap differs across rows: [15, 30]"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 144,
+  "class_no": 17077,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 145,
+  "class_no": 17078,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 146,
+  "class_no": 17079,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 151,
+  "class_no": 18980,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Computer Science I, Computer Science I Lab); departments: BS COMPUTER ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 156,
+  "class_no": 17081,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 157,
+  "class_no": 17082,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-601: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 158,
+  "class_no": 17083,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-602: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 159,
+  "class_no": 17308,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 791-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 160,
+  "class_no": 17527,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 791-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 161,
+  "class_no": 17084,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 162,
+  "class_no": 17085,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 163,
+  "class_no": 17086,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 164,
+  "class_no": 17392,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 174,
+  "class_no": 17367,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Mat Proc Studio 1, Materials Processing); departments: INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 177,
+  "class_no": 17595,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Mat Proc Studio 2, Materials Processing); departments: INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 180,
+  "class_no": 17806,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Mat Proc Studio 3, Materials Processing); departments: INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 183,
+  "class_no": 18465,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Mat Proc Studio 4, Materials Processing); departments: INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 191,
+  "class_no": 17168,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 192,
+  "class_no": 17271,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 193,
+  "class_no": 17883,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 194,
+  "class_no": 17091,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Systems Simulation, Systems Simulation LAB); departments: INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 202,
+  "class_no": 17684,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 203,
+  "class_no": 17884,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-601: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 204,
+  "class_no": 17887,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-602: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 205,
+  "class_no": 19205,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-603: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 206,
+  "class_no": 19206,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-604: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 207,
+  "class_no": 17599,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 795-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 209,
+  "class_no": 17097,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Statics); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 218,
+  "class_no": 17100,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT Studio 1, EDT-Workshop 1); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 220,
+  "class_no": 17101,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT Studio 2, EDT-Workshop 2); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 222,
+  "class_no": 17102,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT Studio 3, EDT-Workshop 3); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 224,
+  "class_no": 17103,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT Studio 4, EDT-Workshop 4); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 226,
+  "class_no": 17104,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT Studio 5, EDT-Workshop 5); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 232,
+  "class_no": 17182,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Introduction to Programming for Engnrs); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 234,
+  "class_no": 17461,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Introduction to Programming for Engnrs); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 256,
+  "class_no": 17114,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (System Dynamics, System Dynamics Lab); departments: MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 262,
+  "class_no": 17119,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 263,
+  "class_no": 17120,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 264,
+  "class_no": 17121,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 265,
+  "class_no": 17122,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 271,
+  "class_no": 17322,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 272,
+  "class_no": 17323,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-601: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 273,
+  "class_no": 17525,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-602: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 274,
+  "class_no": 17885,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-603: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 275,
+  "class_no": 17886,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-604: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 276,
+  "class_no": 17685,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 791-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 277,
+  "class_no": 17349,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 795-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 284,
+  "class_no": 17615,
+  "category": "duplicate_class_no",
+  "action": "merged (identical meeting, cross-listed row)",
+  "detail": "CSEC 140 listed again under COMPUTING"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 345,
+  "class_no": 17215,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 346,
+  "class_no": 17347,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 347,
+  "class_no": 17878,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 348,
+  "class_no": 17879,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 349,
+  "class_no": 17880,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-604: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 350,
+  "class_no": 17881,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-605: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 368,
+  "class_no": 18623,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Designing the User Experience); departments: BS CIT"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 373,
+  "class_no": 17683,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-600: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 374,
+  "class_no": 17348,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-601: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 375,
+  "class_no": 17873,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-602: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 376,
+  "class_no": 17874,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-603: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 377,
+  "class_no": 17875,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-604: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 378,
+  "class_no": 17876,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-605: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 379,
+  "class_no": 17877,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-606: arranged"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 408,
+  "class_no": 17431,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 409,
+  "class_no": 17500,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-601: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 410,
+  "class_no": 17526,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-602: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 411,
+  "class_no": 19134,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-603: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 412,
+  "class_no": 17645,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-600: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 413,
+  "class_no": 17682,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-601: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 414,
+  "class_no": 18752,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-602: by_approval"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 416,
+  "class_no": 17663,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Drawing I); departments: NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 418,
+  "class_no": 17754,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Drawing I); departments: NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 483,
+  "class_no": 18958,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Public Relations); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 486,
+  "class_no": 17172,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Communication); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 496,
+  "class_no": 18620,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Reporting and Writing for News Media); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 517,
+  "class_no": 17254,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Introduction to Academic English); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 527,
+  "class_no": 17377,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Global Literature: Reading Across Worlds); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 562,
+  "class_no": 18553,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Politics of China); departments: LIBERAL ARTS"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 711,
+  "class_no": 17017,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 713,
+  "class_no": 17469,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 715,
+  "class_no": 17662,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 717,
+  "class_no": 17676,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 725,
+  "class_no": 17228,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 111-60R1: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 727,
+  "class_no": 17229,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 111-60R2: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 729,
+  "class_no": 17332,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 111-60R3: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 731,
+  "class_no": 17560,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 111-60R4: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 740,
+  "class_no": 17621,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-600R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 742,
+  "class_no": 17622,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-601R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 744,
+  "class_no": 17623,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-602R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 746,
+  "class_no": 17624,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-603R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 748,
+  "class_no": 17824,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-604R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 750,
+  "class_no": 17825,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-605R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 752,
+  "class_no": 17847,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-606R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 754,
+  "class_no": 18569,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-607R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 756,
+  "class_no": 18570,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-608R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 758,
+  "class_no": 19106,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-609R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 760,
+  "class_no": 19145,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-610R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 762,
+  "class_no": 17625,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-600R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 764,
+  "class_no": 17626,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-601R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 766,
+  "class_no": 17627,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-602R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 768,
+  "class_no": 17628,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-603R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 770,
+  "class_no": 17830,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-604R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 772,
+  "class_no": 18571,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-605R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 774,
+  "class_no": 18572,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-606R: online_async"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 775,
+  "class_no": 17041,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Discrete Math for Computing, Discrete Math for Computing Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 775,
+  "class_no": 17041,
+  "category": "partial_non_meeting",
+  "action": "kept timed meetings, untimed rows ignored for conflicts",
+  "detail": "MATH 190-600: extra rows online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 3,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BUSINESS"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 28,
+  "class_no": 57991,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 29,
+  "class_no": 57992,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 30,
+  "class_no": 57993,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 31,
+  "class_no": 57994,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 44,
+  "class_no": 57263,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 70,
+  "class_no": 58439,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '9:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 70,
+  "class_no": 58439,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '10:20 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 71,
+  "class_no": 58001,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 72,
+  "class_no": 58002,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 73,
+  "class_no": 58003,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 74,
+  "class_no": 58004,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 75,
+  "class_no": 58005,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 77,
+  "class_no": 57584,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '4:05 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 77,
+  "class_no": 57584,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '5:25 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 78,
+  "class_no": 57477,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '2:35 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 78,
+  "class_no": 57477,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '3:55 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 79,
+  "class_no": 58606,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '10:30 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 79,
+  "class_no": 58606,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '11:50 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 80,
+  "class_no": 57302,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 81,
+  "class_no": 57718,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 82,
+  "class_no": 57863,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 83,
+  "class_no": 58006,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 84,
+  "class_no": 58007,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 94,
+  "class_no": 57417,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '9:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 94,
+  "class_no": 57417,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '10:20 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 95,
+  "class_no": 57900,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '4:05 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 95,
+  "class_no": 57900,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '5:25 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 96,
+  "class_no": 58008,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 97,
+  "class_no": 58009,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 98,
+  "class_no": 58010,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 99,
+  "class_no": 57303,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 100,
+  "class_no": 58011,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 101,
+  "class_no": 58012,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 107,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "OLI"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 111,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 115,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ELECTRICAL AND COMPUTER ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 116,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 145,
+  "class_no": 57215,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 146,
+  "class_no": 57216,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 147,
+  "class_no": 57217,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 148,
+  "class_no": 57218,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 150,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS COMPUTER ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 157,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 160,
+  "class_no": 57220,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 161,
+  "class_no": 57221,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 162,
+  "class_no": 57484,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 163,
+  "class_no": 58430,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 164,
+  "class_no": 58431,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 173,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 203,
+  "class_no": 57229,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 204,
+  "class_no": 57230,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 205,
+  "class_no": 57864,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 206,
+  "class_no": 58448,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 211,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ME ENGINEERING MNGMT"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 216,
+  "class_no": 57851,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 217,
+  "class_no": 58036,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 218,
+  "class_no": 58037,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 221,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 243,
+  "class_no": null,
+  "category": "missing_class_no",
+  "action": "skipped",
+  "detail": "row has data but no Class # (Thermodynamics I)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 274,
+  "class_no": 57248,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 275,
+  "class_no": 57249,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 276,
+  "class_no": 57250,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 277,
+  "class_no": 57346,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 280,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ME/MS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 285,
+  "class_no": 57471,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 285,
+  "class_no": 57471,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 286,
+  "class_no": 57472,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 286,
+  "class_no": 57472,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 287,
+  "class_no": 57496,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 287,
+  "class_no": 57496,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 288,
+  "class_no": 58040,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 288,
+  "class_no": 58040,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 289,
+  "class_no": 57848,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 290,
+  "class_no": 57852,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 291,
+  "class_no": 57853,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 292,
+  "class_no": 58021,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 293,
+  "class_no": 57256,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 294,
+  "class_no": 57257,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 295,
+  "class_no": 57486,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '0 - 2 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 295,
+  "class_no": 57486,
+  "category": "enrollment_cap",
+  "action": "set to null",
+  "detail": "Enr Cap 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 296,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "COMPUTING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 361,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS CYBERSECURITY"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 381,
+  "class_no": 57618,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '4:30 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 381,
+  "class_no": 57618,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '5:50 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 389,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS CIT"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 425,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MS CYBERSECURITY"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 431,
+  "class_no": 57576,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 432,
+  "class_no": 57719,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 433,
+  "class_no": 57720,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-6 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 434,
+  "class_no": 57577,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "variable credits '1-3 Cr'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 439,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "BS NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 472,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "LIBERAL ARTS"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 539,
+  "class_no": 58637,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58637'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 650,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 698,
+  "class_no": 58662,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '10:05 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 698,
+  "class_no": 58662,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '11:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 700,
+  "class_no": 57984,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '1:05 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 700,
+  "class_no": 57984,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '2:55 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 703,
+  "class_no": 58663,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58663'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 704,
+  "class_no": 58663,
+  "category": "ditto_mark",
+  "action": "filled from row above",
+  "detail": "section"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 704,
+  "class_no": 58663,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58663'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 706,
+  "class_no": 58665,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '9:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 706,
+  "class_no": 58665,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '11:50 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 714,
+  "class_no": 57412,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '12:00 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 714,
+  "class_no": 57412,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '1:20 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 716,
+  "class_no": 57541,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '1:05 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 716,
+  "class_no": 57541,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '2:25 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 723,
+  "class_no": 57669,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '12:00 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 723,
+  "class_no": 57669,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '1:20 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 725,
+  "class_no": 57340,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 726,
+  "class_no": 57177,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '9:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 726,
+  "class_no": 57177,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '10:50 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 729,
+  "class_no": 57808,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '3:30 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 729,
+  "class_no": 57808,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '5:20 PM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 732,
+  "class_no": 57533,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time Start: '9:00 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 732,
+  "class_no": 57533,
+  "category": "time_text",
+  "action": "parsed",
+  "detail": "Time End: '10:50 AM'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 737,
+  "class_no": 57695,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 739,
+  "class_no": 57696,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 741,
+  "class_no": 57697,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 743,
+  "class_no": 57775,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 745,
+  "class_no": 57691,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 747,
+  "class_no": 57692,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 749,
+  "class_no": 57693,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 751,
+  "class_no": 57694,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 753,
+  "class_no": 57810,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 755,
+  "class_no": 57964,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 757,
+  "class_no": 57965,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 759,
+  "class_no": 58642,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 761,
+  "class_no": 58643,
+  "category": "credits",
+  "action": "parsed",
+  "detail": "unparseable credits 'N/A'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 763,
+  "class_no": 57587,
+  "category": "instructor_misplaced",
+  "action": "instructor set to TBD",
+  "detail": "Instructor column contains 'Online'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 765,
+  "class_no": 57631,
+  "category": "instructor_misplaced",
+  "action": "instructor set to TBD",
+  "detail": "Instructor column contains 'Online'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 770,
+  "class_no": 57776,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57776'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 771,
+  "class_no": 57183,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57183'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 772,
+  "class_no": 57662,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57662'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 772,
+  "class_no": 57662,
+  "category": "instructor_misplaced",
+  "action": "instructor set to TBD",
+  "detail": "Instructor column contains 'Online'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 773,
+  "class_no": 57409,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57409'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 774,
+  "class_no": 57663,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57663'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 774,
+  "class_no": 57663,
+  "category": "instructor_misplaced",
+  "action": "instructor set to TBD",
+  "detail": "Instructor column contains 'Online'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 775,
+  "class_no": 58646,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58646'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 776,
+  "class_no": 58647,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58647'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 776,
+  "class_no": 58647,
+  "category": "instructor_misplaced",
+  "action": "instructor set to TBD",
+  "detail": "Instructor column contains 'Online'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 781,
+  "class_no": 57706,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57706'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 782,
+  "class_no": 58616,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58616'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 785,
+  "class_no": 57189,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57189'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 786,
+  "class_no": 57190,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '57190'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 790,
+  "class_no": 58617,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58617'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 791,
+  "class_no": 58618,
+  "category": "text_number",
+  "action": "cast to int",
+  "detail": "Class # stored as text '58618'"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 804,
+  "class_no": null,
+  "category": "department_banner",
+  "action": "used as department",
+  "detail": "ASC"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 28,
+  "class_no": 57991,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 399-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 29,
+  "class_no": 57992,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 399-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 30,
+  "class_no": 57993,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 399-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 31,
+  "class_no": 57994,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 399-603: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 34,
+  "class_no": 57602,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 35,
+  "class_no": 57995,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 36,
+  "class_no": 57996,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 37,
+  "class_no": 57997,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "FINC 499-603: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 44,
+  "class_no": 57263,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "INTB 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 71,
+  "class_no": 58001,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 399-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 72,
+  "class_no": 58002,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 399-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 73,
+  "class_no": 58003,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 399-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 74,
+  "class_no": 58004,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 399-603: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 75,
+  "class_no": 58005,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 399-604: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 80,
+  "class_no": 57302,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 81,
+  "class_no": 57718,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 82,
+  "class_no": 57863,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 83,
+  "class_no": 58006,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 84,
+  "class_no": 58007,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MGMT 499-604: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 96,
+  "class_no": 58008,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 399-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 97,
+  "class_no": 58009,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 399-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 98,
+  "class_no": 58010,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 399-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 99,
+  "class_no": 57303,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 100,
+  "class_no": 58011,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 101,
+  "class_no": 58012,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MKTG 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 103,
+  "class_no": 57500,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "SCBI 35-600: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 104,
+  "class_no": 57501,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "SCBI 35-601: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 105,
+  "class_no": 57585,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "SCBI 35-602: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 106,
+  "class_no": 57701,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "SCBI 35-603: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 108,
+  "class_no": 57634,
+  "category": "duplicate_class_no",
+  "action": "ambiguous: kept all patterns as meetings",
+  "detail": "2 rows (Leading Teams in Organizations); departments: ME ENGINEERING MNGMT, OLI"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 112,
+  "class_no": 57226,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EGEN 99-600: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 113,
+  "class_no": 57259,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EGEN 99-601: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 114,
+  "class_no": 57721,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EGEN 99-602: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 119,
+  "class_no": 57171,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Digital Systems I, Digital Systems I Recitation); departments: BS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 123,
+  "class_no": 57448,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Digital Systems I, Digital Systems I Recitation); departments: BS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 134,
+  "class_no": 57199,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Circuits I, Circuits I Recitation); departments: BS ELECTRICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 202,
+  "class_no": 58433,
+  "category": "duplicate_class_no",
+  "action": "merged (identical meeting, cross-listed row)",
+  "detail": "EGEN 498 listed again under BS INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 273,
+  "class_no": 58433,
+  "category": "duplicate_class_no",
+  "action": "merged (identical meeting, cross-listed row)",
+  "detail": "EGEN 498 listed again under BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 145,
+  "class_no": 57215,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 146,
+  "class_no": 57216,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 147,
+  "class_no": 57217,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 148,
+  "class_no": 57218,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 160,
+  "class_no": 57220,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 161,
+  "class_no": 57221,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 162,
+  "class_no": 57484,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 163,
+  "class_no": 58430,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-603: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 164,
+  "class_no": 58431,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 790-604: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 165,
+  "class_no": 57222,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 791-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 166,
+  "class_no": 57601,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 791-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 167,
+  "class_no": 57223,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 168,
+  "class_no": 57224,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 169,
+  "class_no": 57225,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 170,
+  "class_no": 57723,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 171,
+  "class_no": 58432,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 792-604: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 172,
+  "class_no": 57702,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EEEE 795-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 175,
+  "class_no": 57267,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Mat Proc Studio 1, Mat Proc Workshop 1); departments: BS INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 196,
+  "class_no": 57274,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Ergonomics/Human Factors, Human Factors Lab); departments: BS INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 198,
+  "class_no": 58447,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Ergonomics/Human Factors, Human Factors Lab); departments: BS INDUSTRIAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 203,
+  "class_no": 57229,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 204,
+  "class_no": 57230,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 205,
+  "class_no": 57864,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 206,
+  "class_no": 58448,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 216,
+  "class_no": 57851,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 217,
+  "class_no": 58036,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 218,
+  "class_no": 58037,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 790-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 219,
+  "class_no": 57822,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISEE 795-600: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 222,
+  "class_no": 57334,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 225,
+  "class_no": 57335,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 228,
+  "class_no": 57336,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 231,
+  "class_no": 57403,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 234,
+  "class_no": 57465,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 237,
+  "class_no": 57466,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "3 rows (Engineering Mechanics Lab, Lab, Studio); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 241,
+  "class_no": 58649,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (EDT-Studio, EDT-Workshop); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 260,
+  "class_no": 57239,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Engnr Msrmt Lab L1, Engnr Msrmt Lab Lecture); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 262,
+  "class_no": 57240,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Engnr Msrmt Lab L2, Engnr Msrmt Lab Lecture); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 264,
+  "class_no": 58444,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Engnr Msrmt Lab L3, Engnr Msrmt Lab Lecture); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 266,
+  "class_no": 58445,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Engnr Msrmt Lab L4, Engnr Msrmt Lab Lecture); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 268,
+  "class_no": 58446,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Engnr Msrmt Lab L5, Engnr Msrmt Lab Lecture); departments: BS MECHANICAL ENGINEERING"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 274,
+  "class_no": 57248,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 275,
+  "class_no": 57249,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 276,
+  "class_no": 57250,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 277,
+  "class_no": 57346,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 285,
+  "class_no": 57471,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 286,
+  "class_no": 57472,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 287,
+  "class_no": 57496,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 288,
+  "class_no": 58040,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 790-603: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 289,
+  "class_no": 57848,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 791-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 290,
+  "class_no": 57852,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 791-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 291,
+  "class_no": 57853,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 791-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 292,
+  "class_no": 58021,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 791-603: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 293,
+  "class_no": 57256,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 792-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 294,
+  "class_no": 57257,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 792-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 295,
+  "class_no": 57486,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MECE 795-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 382,
+  "class_no": 57304,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 383,
+  "class_no": 57394,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 384,
+  "class_no": 57988,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 385,
+  "class_no": 57989,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 386,
+  "class_no": 57990,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 499-604: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 390,
+  "class_no": 57201,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 99-600: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 391,
+  "class_no": 57567,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 99-601: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 392,
+  "class_no": 57840,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 99-602: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 406,
+  "class_no": 57305,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-600: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 407,
+  "class_no": 57717,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 408,
+  "class_no": 57860,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 409,
+  "class_no": 57862,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 410,
+  "class_no": 57998,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-604: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 411,
+  "class_no": 57999,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-605: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 412,
+  "class_no": 58000,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "ISTE 499-606: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 431,
+  "class_no": 57576,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 432,
+  "class_no": 57719,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 433,
+  "class_no": 57720,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 790-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 434,
+  "class_no": 57577,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 791-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 435,
+  "class_no": 57704,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-600: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 436,
+  "class_no": 57716,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-601: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 437,
+  "class_no": 57859,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-602: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 438,
+  "class_no": 58041,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "CSEC 900-603: by_approval"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 445,
+  "class_no": 57941,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Drawing II); departments: BS NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 447,
+  "class_no": 57942,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (4D Design Lab, 4D Design Lecture); departments: BS NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 449,
+  "class_no": 57943,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (4D Design Lab, 4D Design Lecture); departments: BS NEW MEDIA DESIGN"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 603,
+  "class_no": 58017,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "PSYC 550-600: tbd"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 604,
+  "class_no": 58018,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "PSYC 550-601: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 605,
+  "class_no": 58019,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "PSYC 550-602: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 606,
+  "class_no": 58020,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "PSYC 550-603: arranged"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 703,
+  "class_no": 58663,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Computational Statistics and Data Science Methods for Biology); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 717,
+  "class_no": 57174,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 717,
+  "class_no": 57174,
+  "category": "partial_non_meeting",
+  "action": "kept timed meetings, untimed rows ignored for conflicts",
+  "detail": "MATH 90-600: extra rows online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 719,
+  "class_no": 57591,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Algebra, Algebra Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 719,
+  "class_no": 57591,
+  "category": "partial_non_meeting",
+  "action": "kept timed meetings, untimed rows ignored for conflicts",
+  "detail": "MATH 90-601: extra rows online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 725,
+  "class_no": 57340,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 111-60R1: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 737,
+  "class_no": 57695,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-600: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 739,
+  "class_no": 57696,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-601: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 741,
+  "class_no": 57697,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-602: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 743,
+  "class_no": 57775,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 181R-603: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 745,
+  "class_no": 57691,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-600: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 747,
+  "class_no": 57692,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-601: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 749,
+  "class_no": 57693,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-602: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 751,
+  "class_no": 57694,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-603: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 753,
+  "class_no": 57810,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-604: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 755,
+  "class_no": 57964,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-605: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 757,
+  "class_no": 57965,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-606: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 759,
+  "class_no": 58642,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-607: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 761,
+  "class_no": 58643,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 182R-608: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 762,
+  "class_no": 57587,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Discrete Mathematics for Computing, Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 762,
+  "class_no": 57587,
+  "category": "partial_non_meeting",
+  "action": "kept timed meetings, untimed rows ignored for conflicts",
+  "detail": "MATH 190-600: extra rows online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 764,
+  "class_no": 57631,
+  "category": "duplicate_class_no",
+  "action": "modeled as multiple meetings",
+  "detail": "2 rows (Discrete Mathematics for Computing, Recitation); departments: MATH/SCIENCE"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 764,
+  "class_no": 57631,
+  "category": "partial_non_meeting",
+  "action": "kept timed meetings, untimed rows ignored for conflicts",
+  "detail": "MATH 190-601: extra rows online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 772,
+  "class_no": 57662,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 231-60R1: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 774,
+  "class_no": 57663,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 231-60R2: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 776,
+  "class_no": 58647,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "MATH 231-60R3: online_async"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 811,
+  "class_no": 58687,
+  "category": "non_meeting",
+  "action": "kept, shown separately (never conflicts)",
+  "detail": "EDGE 61-606: tbd"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 99,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 105: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 106,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 281: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 123,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 374: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 126,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 380: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 128,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 414: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 131,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 420: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 134,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 447: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 136,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 480: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 140,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 484: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 148,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CMPE 110: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 166,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "ISEE 120: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 174,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "ISEE 140: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 213,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MECE 104: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 241,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MECE 301: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 299,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 221: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 309,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 241: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 321,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 245: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 331,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CSEC 310: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 338,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CSEC 462: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 381,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 102: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 395,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 242: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 422,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 111: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 426,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 201: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 430,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 202: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 435,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "PHAR 160: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 439,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 302: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 441,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 305: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 649,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOG 115: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 653,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOG 140: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 697,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOL 231: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 724,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 111: LEC, REC (any combination)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 739,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 181: LEC, REC (paired by section number)"
+ },
+ {
+  "term": "Fall 2026",
+  "row": 761,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 182: LEC, REC (paired by section number)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 117,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 105: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 119,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 120: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 127,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 220: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 134,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 281: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 138,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "EEEE 282: LEC, REC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 151,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CMPE 110: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 153,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CMPE 160: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 182,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "ISEE 301: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 186,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "ISEE 304: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 190,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "ISEE 323: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 324,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 221: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 336,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 241: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 348,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 245: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 369,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CSEC 310: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 374,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CSEC 462: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 414,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NSSA 102: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 428,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CSEC 742: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 452,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 103: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 456,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 112: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 460,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 203: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 464,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 204: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 468,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 301: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 470,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "NMDE 303: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 651,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOG 115: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 657,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOG 140: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 699,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOL 231: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 701,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "BIOL 331: LEC, STU (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 705,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "CHMG 123: LAB, LEC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 724,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 111: LEC, REC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 736,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 181: LEC, REC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 744,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 182: LEC, REC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 771,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "MATH 231: LEC, REC (any combination)"
+ },
+ {
+  "term": "Spring 2027",
+  "row": 785,
+  "class_no": null,
+  "category": "linked_components",
+  "action": "one section per component required",
+  "detail": "PHYS 111: LEC, REC (any combination)"
+ }
+]

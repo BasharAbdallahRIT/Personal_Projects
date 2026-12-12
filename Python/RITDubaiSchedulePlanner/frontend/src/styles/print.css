@@ -1,0 +1,28 @@
+/* Print: just the chosen schedule, black on white, full width. */
+@media print {
+  :root, :root[data-theme='dark'] {
+    --bg: #fff;
+    --surface: #fff;
+    --surface-2: #f5f5f5;
+    --surface-3: #eee;
+    --text: #000;
+    --text-2: #333;
+    --text-3: #555;
+    --border: #ccc;
+    --border-strong: #999;
+    --course-tint: 14%;
+    --hour-h: 44px;
+    --course-0: #1d4ed8; --course-1: #6d28d9; --course-2: #0f766e; --course-3: #be123c;
+    --course-4: #b45309; --course-5: #15803d; --course-6: #0369a1; --course-7: #a21caf;
+    color-scheme: light;
+  }
+  body { background: #fff; }
+  header, aside, footer, [data-print-hide], [role='status'], a[href='#results'] { display: none !important; }
+  main, main * { overflow: visible !important; }
+  main { padding: 0 !important; height: auto !important; }
+  div:has(> aside) { display: block !important; height: auto !important; }
+  button { box-shadow: none !important; }
+  [role='group'][aria-label='Weekly calendar'] { break-inside: avoid; }
+  table { break-inside: auto; }
+  tr { break-inside: avoid; }
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+
+# Env / OS / editor
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tooling
+.claude/
+
+# Live seat counts (imported locally or polled from a feed)
+data/seats.json
+
+# UI check output
+frontend/screenshots/

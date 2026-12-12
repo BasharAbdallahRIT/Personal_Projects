@@ -1,0 +1,14 @@
+{
+  "name": "RIT Dubai Schedule Planner",
+  "short_name": "Dubai Planner",
+  "description": "Unofficial planner for ranked, conflict-free RIT Dubai weekly schedules.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

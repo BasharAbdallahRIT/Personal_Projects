@@ -8,6 +8,7 @@ This repository holds my personal and course projects. Each folder has its own c
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [RIT Dubai Schedule Planner](Python/RITDubaiSchedulePlanner) | Planner that turns the published RIT Dubai class schedule into ranked, conflict-free weekly schedules ([live site](https://rit-dubai-schedule-planner.vercel.app)). Spreadsheet parser, backtracking solver with scoring and no-solution hints, live seat counts, `.ics` and PNG export. Tested with pytest, Vitest and Playwright browser checks. | Python, FastAPI, openpyxl, React, Vite |
 | [Meet The Cheese](TypeScript/MeetTheCheese) | Bilingual English/Arabic menu and WhatsApp ordering site for a three-branch UAE restaurant, built on my own initiative as a demo for the owner. 138 menu items, per-branch cart, QR-code branch links, 34 automated tests. | TypeScript, React, Vite, Tailwind CSS, Vitest |
 | [First Gear](TypeScript/FirstGear) | Unofficial bilingual English/Arabic demo site for a car polish and cleaning shop in Ajman, built on my own initiative. Language switch with RTL layout, interactive paint-swatch picker, booking form that composes a WhatsApp message. Automated tests for content, language switch and booking form. | TypeScript, React, Vite, Vitest |
 | [GameZone Database](SQL/GameZoneDatabase) | Course project: 10-table relational database for an esports lounge, with constraints, 7 analytical queries and 2 maintenance scripts. | SQL, MySQL / MariaDB |

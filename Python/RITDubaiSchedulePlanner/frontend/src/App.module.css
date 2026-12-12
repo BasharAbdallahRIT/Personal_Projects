@@ -1,0 +1,114 @@
+.app { min-height: 100dvh; display: flex; flex-direction: column; }
+
+.skip {
+  position: absolute;
+  left: var(--space-3);
+  top: -100px;
+  z-index: var(--z-toast);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: var(--weight-semibold);
+  text-decoration: none;
+}
+.skip:focus { top: var(--space-2); }
+
+.shell { flex: 1; display: flex; flex-direction: column; }
+.sidebar { display: flex; flex-direction: column; background: var(--surface); --sidebar-bg: var(--surface); }
+.sidebarScroll { --sidebar-pad: var(--space-4); display: flex; flex-direction: column; gap: var(--space-6); padding: var(--sidebar-pad); }
+.main { min-width: 0; padding: var(--space-4); outline: none; scroll-margin-top: var(--topbar-h); display: flex; flex-direction: column; }
+
+.actionBar {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.generate { flex: 1; }
+.reset { flex: none; }
+
+.footer {
+  display: grid;
+  gap: var(--space-1);
+  margin-top: auto; /* anchored to the bottom of the results pane */
+  padding: var(--space-5) 0 var(--space-2);
+  border-top: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: var(--text-sm);
+}
+.footNote { color: var(--text-3); font-size: var(--text-xs); }
+.footNote a { color: var(--text-2); }
+.main > :first-child { flex: 1 0 auto; margin-bottom: var(--space-8); }
+
+/* demo mode: a clear banner with one-click exit; the user's plan is restored on exit */
+.demoBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-height: 44px;
+  padding: var(--space-1) var(--space-4);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  font-size: var(--text-sm);
+}
+.demoText { flex: 1; min-width: 0; }
+.demoText strong { font-weight: var(--weight-semibold); }
+.demoMore { color: var(--text-2); }
+@media (max-width: 640px) {
+  .demoBar { flex-wrap: wrap; padding-inline: var(--space-3); }
+  .demoText { flex-basis: 100%; }
+  .demoBar > svg { display: none; }
+}
+
+/* ---------- desktop: two-pane app shell ---------- */
+@media (min-width: 1024px) {
+  .app { height: 100dvh; min-height: 0; }
+  .shell {
+    display: grid;
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .sidebar { border-right: 1px solid var(--border); min-height: 0; }
+  .sidebarScroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .main { overflow-y: auto; padding: var(--space-5) var(--space-6) var(--space-4); }
+}
+@media (min-width: 1600px) {
+  .main { padding-inline: var(--space-8); }
+}
+
+/* ---------- tablet / mobile: single column, sticky bottom action bar ---------- */
+@media (max-width: 1023px) {
+  /* room for the fixed action bar (44px button + 2 x 12px padding + border), so the last element is reachable */
+  .app { padding-bottom: calc(var(--touch-min) + 2 * var(--space-3) + 1px + var(--space-4) + env(safe-area-inset-bottom)); }
+  .sidebar { border-bottom: 1px solid var(--border); }
+  .actionBar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-sticky);
+    padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-up);
+  }
+}
+@media (max-width: 400px) {
+  .sidebarScroll { --sidebar-pad: var(--space-3); }
+  .main { padding: var(--space-3); }
+  .actionBar { padding-inline: var(--space-3); }
+}
+
+/* "Try demo" becomes "Demo" on very narrow phones */
+.demoShort { display: none; }
+@media (max-width: 400px) {
+  .demoBtn { padding-inline: var(--space-3); }
+  .demoLong { display: none; }
+  .demoShort { display: inline; }
+}

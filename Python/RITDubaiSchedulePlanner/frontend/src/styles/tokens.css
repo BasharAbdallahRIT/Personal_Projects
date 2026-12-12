@@ -1,0 +1,178 @@
+/* Design tokens. Every color, size, radius, shadow, layer and duration in the
+   app comes from here. Light is the base; dark overrides colors only. */
+
+:root {
+  /* spacing (4px grid) */
+  --space-0: 2px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 56px;
+
+  /* radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* type */
+  --font-sans: 'Inter Variable', 'Inter Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, monospace;
+  --text-2xs: 0.6875rem; /* 11 */
+  --text-xs: 0.75rem;    /* 12 */
+  --text-sm: 0.8125rem;  /* 13 */
+  --text-md: 0.875rem;   /* 14 */
+  --text-lg: 1rem;       /* 16 */
+  --text-xl: 1.25rem;    /* 20 */
+  --text-2xl: 1.5rem;    /* 24 */
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --tracking-tight: -0.011em;
+  --tracking-caps: 0.06em;
+
+  /* layout */
+  --topbar-h: 56px;
+  --sidebar-w: 380px;
+  --hour-h: 64px;
+  --control-h: 36px;
+  --control-h-sm: 28px;
+  --touch-min: 40px;
+
+  /* layers */
+  --z-base: 1;
+  --z-raised: 5;
+  --z-sticky: 20;
+  --z-popover: 50;
+  --z-dialog: 70;
+  --z-toast: 90;
+
+  /* motion */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --dur-slow: 240ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* colors: light */
+  --brand: #f76902;
+  --bg: #f7f7f8;
+  --surface: #ffffff;
+  --surface-2: #f4f4f6;
+  --surface-3: #ebebef;
+  --surface-hover: #f0f0f3;
+  --border: #e4e4e9;
+  --border-strong: #d1d1d8;
+  --text: #17171a;
+  --text-2: #4f4f57;
+  --text-3: #6b6b74;
+  --accent: #c2410c;
+  --accent-hover: #a8370a;
+  --accent-text: #b93d0b;
+  --accent-soft: #fff1e8;
+  --accent-ring: rgb(194 65 12 / 0.35);
+  --on-accent: #ffffff;
+  --good: #157a3b;
+  --good-soft: #e8f6ed;
+  --bad: #b42318;
+  --bad-soft: #fdecea;
+  --warn: #965a06;
+  --warn-soft: #fef4dc;
+  --focus: #2563eb;
+  --overlay: rgb(15 15 20 / 0.45);
+  --hatch: rgb(23 23 26 / 0.05);
+  --now: #dc2626;
+  --inverse-good: #6ee7a0;
+  --inverse-bad: #fca5a5;
+
+  --shadow-xs: 0 1px 1px rgb(16 16 20 / 0.04);
+  --shadow-sm: 0 1px 2px rgb(16 16 20 / 0.06), 0 1px 1px rgb(16 16 20 / 0.03);
+  --shadow-md: 0 4px 12px rgb(16 16 20 / 0.08), 0 1px 3px rgb(16 16 20 / 0.06);
+  --shadow-lg: 0 16px 40px rgb(16 16 20 / 0.14), 0 4px 12px rgb(16 16 20 / 0.08);
+  --shadow-up: 0 -4px 16px rgb(16 16 20 / 0.06);
+
+  /* course palette (text/border strength tuned for each theme) */
+  --course-0: #1d4ed8;
+  --course-1: #6d28d9;
+  --course-2: #0f766e;
+  --course-3: #be123c;
+  --course-4: #b45309;
+  --course-5: #15803d;
+  --course-6: #0369a1;
+  --course-7: #a21caf;
+  --course-tint: 11%;
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0b0b0d;
+  --surface: #121215;
+  --surface-2: #18181c;
+  --surface-3: #212127;
+  --surface-hover: #1d1d22;
+  --border: #25252b;
+  --border-strong: #34343c;
+  --text: #ededf0;
+  --text-2: #b0b0b8;
+  --text-3: #8c8c96;
+  --accent: #ff7a1a;
+  --accent-hover: #ff8f40;
+  --accent-text: #ff8c3a;
+  --accent-soft: rgb(255 122 26 / 0.12);
+  --accent-ring: rgb(255 122 26 / 0.4);
+  --on-accent: #1a0b00;
+  --good: #4ade80;
+  --good-soft: rgb(74 222 128 / 0.12);
+  --bad: #f87171;
+  --bad-soft: rgb(248 113 113 / 0.12);
+  --warn: #fbbf24;
+  --warn-soft: rgb(251 191 36 / 0.12);
+  --focus: #60a5fa;
+  --overlay: rgb(0 0 0 / 0.6);
+  --hatch: rgb(255 255 255 / 0.035);
+  --now: #f87171;
+  --inverse-good: #157a3b;
+  --inverse-bad: #b42318;
+
+  --shadow-xs: none;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 6px 16px rgb(0 0 0 / 0.45), 0 0 0 1px rgb(255 255 255 / 0.04);
+  --shadow-lg: 0 20px 48px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.05);
+  --shadow-up: 0 -6px 18px rgb(0 0 0 / 0.5);
+
+  --course-0: #93c5fd;
+  --course-1: #c4b5fd;
+  --course-2: #5eead4;
+  --course-3: #fda4af;
+  --course-4: #fcd34d;
+  --course-5: #86efac;
+  --course-6: #7dd3fc;
+  --course-7: #f0abfc;
+  --course-tint: 14%;
+
+  color-scheme: dark;
+}
+
+@media (max-width: 640px) {
+  :root { --hour-h: 56px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}
